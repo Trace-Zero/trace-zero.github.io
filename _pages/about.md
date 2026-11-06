@@ -32,9 +32,3 @@ Experience
 ======
 - **Undergraduate research intern**, Nuclear Detectors and Robotics Application and Research Center (İZÜNAR), Istanbul Sabahattin Zaim University (July – November 2025). I worked on Geant4 simulations and ROOT data analysis to model detector responses.
 - **Team captain**, Beamline for Schools competition, CERN (2022 – 2023). Our team proposed an experiment on Michel electrons from muon decay, and the proposal won the Outreach Proposal Award. I presented this work as a poster at the Turkish Physical Society Congress.
-
-For those users that need more advanced functionality, the template also supports the following popular tools:
-- [MathJax](https://www.mathjax.org/) for mathematical equations
-- [Mermaid](https://mermaid.js.org/) for diagraming
-- [Plotly](https://plotly.com/javascript/) for plotting
-
