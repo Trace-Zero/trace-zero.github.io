@@ -42,9 +42,9 @@ Schools
   <li><span class="timeline__date">2025</span><strong>Bilkent Physics Summer School</strong>, <span class="timeline__place">Bilkent University</span></li>
   <li><span class="timeline__date">2025</span><strong>Winter School for Data Analysis in Particle Physics</strong>, <span class="timeline__place">TÜBİTAK</span></li>
   <li><span class="timeline__date">2024</span><strong>Characteristic Classes in General Relativity</strong>, <span class="timeline__place">Feza Gürsey Institute</span></li>
-  <li><span class="timeline__date">2023</span><strong>SPINWIP</strong>, <span class="timeline__place">Stanford University (online)</span></li>
-  <li><span class="timeline__date">2022</span><strong>Summer School</strong>, <span class="timeline__place">Kadir Has University</span></li>
-  <li><span class="timeline__date">2021</span><strong>Summer School</strong>, <span class="timeline__place">Sabancı University</span></li>
+  <li><span class="timeline__date">2023</span><strong>SPINWIP</strong>, <span class="timeline__place">Stanford University</span></li>
+  <li><span class="timeline__date">2022</span><strong>Augmented Mechanics</strong>, <span class="timeline__place">Kadir Has University Summer School</span></li>
+  <li><span class="timeline__date">2021</span><strong>Quantum Physics and Cosmology</strong>, <span class="timeline__place">Sabancı University Summer School</span></li>
 </ul>
 
 Skills
