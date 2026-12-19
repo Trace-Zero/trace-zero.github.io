@@ -20,7 +20,7 @@ Research
 ======
 <ul class="timeline">
   <li><span class="timeline__date">2026 – present</span><strong>Dark matter search with CMS Open Data</strong>, <span class="timeline__place">TÜBİTAK 2209-A</span></li>
-  <li><span class="timeline__date">2022 – 2023</span><strong>Beamline for Schools, CERN</strong>, <span class="timeline__place">Outreach Proposal Award</span></li>
+  <li><span class="timeline__date">2022 – 2023</span><strong><a href="https://beamlineforschools.cern/2023-edition/">Beamline for Schools, CERN</a></strong>, <span class="timeline__place">Outreach Proposal Award</span></li>
 </ul>
 
 Experience
