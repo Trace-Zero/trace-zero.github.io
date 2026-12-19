@@ -19,14 +19,14 @@ Research interests
 
 Current research
 ======
-I am the principal investigator of a research project supported by the TÜBİTAK 2209-A Research Project Support Programme for Undergraduate Students. The project searches for dark matter in the mono-Z channel using CMS Open Data. In this channel, a Z boson decays to two charged leptons (electrons or muons) and the event has large missing transverse energy. This missing energy could come from dark matter particles that do not interact with the detector. My advisor is Assistant Professor Nilay Bostan, Department of Physics, Marmara University.
+I am the principal investigator of a research project supported by the TÜBİTAK 2209-A Research Project Support Programme for Undergraduate Students. The project searches for dark matter in the mono-Z channel using CMS Open Data. In this channel, a Z boson decays to two charged leptons (electrons or muons) and recoils against large missing transverse energy. This missing energy could come from dark matter particles that do not interact with the detector. My advisor is Assistant Professor Nilay Bostan, Department of Physics, Marmara University.
 
-I compare two kinds of methods to separate signal from the Standard Model background:
+I compare three machine learning methods with cut-based selections:
 
-- **Supervised learning.** A boosted decision tree (BDT) and a deep neural network (DNN) are trained to tell background from signal.
-- **Density estimation.** A Neural Spline Flow (NSF) learns the probability density of the background only. Events that the model finds unlikely are treated as signal candidates.
+- **Boosted decision tree (BDT)** and **deep neural network (DNN).** Both are trained to tell signal from background.
+- **Neural spline flow (NSF).** It learns two probability densities, one for signal and one for background. The ratio of the two densities is the score.
 
-The background is a cross-section weighted mixture of Drell–Yan, ZZ, WZ, t̄t, and tW simulations. The signal is a simulated dark matter process, q q̄ → Z χ χ̄. I keep the theoretical background of the project in a public [GitHub repository](https://github.com/Trace-Zero/2209-A).
+The background is a cross-section weighted mixture of Drell–Yan, ZZ, WZ, tt̄ and tW simulations at 13 TeV. The signal is a simulated dark matter process with an axial-vector mediator, pp → Z χ χ̄. I keep the theoretical background of the project in a public [GitHub repository](https://github.com/Trace-Zero/2209-A).
 
 Experience
 ======
