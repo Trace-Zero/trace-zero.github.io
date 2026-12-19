@@ -4,4 +4,4 @@ excerpt: "Research intern, İstanbul Sabahattin Zaim University, Jul – Nov 202
 collection: portfolio
 ---
 
-I modeled detector responses with Geant4 simulations and analysed the results with ROOT.
+I modeled detector responses with [Geant4](https://en.wikipedia.org/wiki/Geant4) simulations and analysed the results with [ROOT](https://en.wikipedia.org/wiki/ROOT).
