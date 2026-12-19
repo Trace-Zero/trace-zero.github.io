@@ -1,13 +1,9 @@
 ---
-title: "Analysis of CERN LHC Open Data using Machine Learning Methods"
-excerpt: "Undergraduate lead researcher, Mimar Sinan Fine Arts University (Apr 2026 – ongoing). Signal–background discrimination on CMS open data with BDTs and neural networks."
+title: "Dark Matter Search with CMS Open Data"
+excerpt: "TÜBİTAK 2209-A project, Apr 2026 – ongoing. Mono-Z channel, using BDT, DNN and NSF."
 collection: portfolio
 ---
 
-An independent research project applying machine learning to proton–proton collision data from the CMS experiment at the Large Hadron Collider.
+I search for dark matter in the mono-Z channel using CMS Open Data. I separate signal from background with three methods: a boosted decision tree (BDT), a deep neural network (DNN) and a neural spline flow (NSF).
 
-* Event selection, kinematic feature extraction and classification models in Python, ROOT and C++
-* Boosted decision trees and neural network classifiers for signal–background discrimination, validated with AUC and significance
-* Supervised by Asst. Prof. Nilay Bostan, Department of Physics, Marmara University
-
-The research process is kept at [github.com/Trace-Zero/2209-A](https://github.com/Trace-Zero/2209-A).
+Advisor: Asst. Prof. Nilay Bostan, Marmara University. Code: [github.com/Trace-Zero/2209-A](https://github.com/Trace-Zero/2209-A).

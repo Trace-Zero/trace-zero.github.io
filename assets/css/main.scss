@@ -37,3 +37,7 @@
     "layout/sidebar",
     "layout/json_cv"
 ;
+
+{% if site.site_theme == "event-horizon" %}
+@import "layout/event_horizon";
+{% endif %}

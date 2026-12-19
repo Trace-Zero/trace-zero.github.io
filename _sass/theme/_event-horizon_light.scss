@@ -1,0 +1,59 @@
+/* ==========================================================================
+    EVENT HORIZON THEME - LIGHT VERSION
+    ========================================================================== */
+
+/* Color codes used for the theme */
+$primary-color              : #8b5cf6;
+$dark-primary-color         : mix(#000, $primary-color, 40%);
+$darker-primary-color       : mix(#000, $primary-color, 60%);
+$light-primary-color        : mix(#fff, $primary-color, 50%);
+
+$background                 : #fafafa;
+$background-light           : mix(#000, $background, 4%);
+$background-lighter         : mix(#000, $background, 2%);
+$text                       : #18181b;
+$text-light                 : #52525b;
+$link                       : #6d28d9;
+$link-dark                  : #4c1d95;
+$link-light                 : #7c3aed;
+$bar                        : #0a0a14;
+
+/* Color codes used for the site */
+$danger-color               : #ee5f5b;
+$info-color                 : #2f7f93;
+$notice-color               : #7a8288;
+$success-color              : #62c462;
+$warning-color              : #f89406;
+
+/* Other basic settings for the template */
+$border-radius              : 4px;
+$box-shadow                 : 0 1px 1px rgba(0, 0, 0, 0.125);
+$global-transition          : all 0.2s ease-in-out;
+$masthead-height            : 70px;
+$navicon-width              : 28px;
+$navicon-height             : 4px;
+$sidebar-link-max-width     : 250px;
+$sidebar-screen-min-width   : 1024px;
+
+/* Light theme for the site */
+:root {
+    --global-base-color                 : #{$primary-color};
+    --global-bg-color                   : #{$background};
+    --global-footer-bg-color            : #{$bar};
+    --global-border-color               : #{$light-primary-color};
+    --global-dark-border-color          : #{$background-light};
+    --global-code-background-color      : #{$background-light};
+    --global-code-text-color            : #{$darker-primary-color};
+    --global-fig-caption-color          : #{$text-light};
+    --global-link-color                 : #{$link};
+    --global-link-color-hover           : #{$link-dark};
+    --global-link-color-visited         : #{$link-light};
+    --global-masthead-link-color        : rgba(255, 255, 255, 0.8);
+    --global-masthead-link-color-hover  : #fff;
+    --global-text-color                 : #{$text};
+    --global-text-color-light           : #{$text-light};
+    --global-thead-color                : #{$background-lighter};
+
+    /* New for this theme: color of the dark bars at the top and bottom */
+    --global-bar-color                  : #{$bar};
+}

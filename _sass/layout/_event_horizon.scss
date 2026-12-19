@@ -1,0 +1,53 @@
+/* ==========================================================================
+   EVENT HORIZON
+   Dark bar at the top and bottom, a thin violet line under the menu and a
+   thin violet ring around the profile photo.
+   ========================================================================== */
+
+/* Top menu: dark bar */
+.masthead,
+.masthead__menu-item,
+.greedy-nav,
+.greedy-nav button,
+.greedy-nav .hidden-links {
+  background: var(--global-bar-color);
+}
+
+/* Thin violet line under the menu */
+.masthead::after {
+  background: var(--global-base-color);
+}
+
+/* Theme toggle button: white on the dark bar */
+.greedy-nav button {
+  color: var(--global-masthead-link-color);
+}
+
+/* Site name and the current page: white, with a violet underline */
+.greedy-nav .visible-links li:first-child a,
+.masthead__menu-item.selected a,
+.masthead__menu-item.selected a:hover {
+  color: #fff;
+  border-bottom-color: var(--global-base-color);
+}
+
+/* Bottom bar: same dark color, same thin violet line */
+.page__footer {
+  border-top: 1px solid var(--global-base-color);
+  color: rgba(255, 255, 255, 0.6);
+
+  .fas,
+  .fab,
+  .far,
+  .fal {
+    color: rgba(255, 255, 255, 0.6);
+  }
+}
+
+/* Profile photo: thin violet ring */
+.author__avatar img {
+  @include breakpoint($large) {
+    padding: 4px;
+    border: 1px solid var(--global-base-color);
+  }
+}

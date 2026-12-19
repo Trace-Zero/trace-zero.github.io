@@ -36,7 +36,7 @@ Research Projects
 * **Analysis of CERN LHC Open Data using Machine Learning Methods**, Mimar Sinan Fine Arts University, undergraduate lead researcher, Apr 2026 – ongoing
   * Independent project applying machine learning to proton–proton collision data from the CMS experiment at the LHC
   * Event selection, kinematic feature extraction and classification with Python, ROOT and C++
-  * Boosted decision trees and neural network classifiers for signal–background discrimination, validated with AUC and significance
+  * Boosted decision tree (BDT), deep neural network (DNN) and neural spline flow (NSF) for signal–background discrimination, validated with AUC and significance
   * Supervised by Asst. Prof. Nilay Bostan, Department of Physics, Marmara University
   * Repository: [github.com/Trace-Zero/2209-A](https://github.com/Trace-Zero/2209-A)
 * **Beamline for Schools (BL4S) Competition, CERN**, Team captain, Dec 2022 – Apr 2023

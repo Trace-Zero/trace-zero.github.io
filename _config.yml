@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "contrast" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "event-horizon" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Safiye K. Eker"
 title_separator          : "-"
 name                     : &name "Safiye K. Eker"

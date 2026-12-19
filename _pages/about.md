@@ -21,9 +21,9 @@ Current research
 ======
 I am the principal investigator of a research project supported by the TÜBİTAK 2209-A Research Project Support Programme for Undergraduate Students. The project searches for dark matter in the mono-Z channel using CMS Open Data. In this channel, a Z boson decays to two charged leptons (electrons or muons) and the event has large missing transverse energy. This missing energy could come from dark matter particles that do not interact with the detector. My advisor is Assistant Professor Nilay Bostan, Department of Physics, Marmara University.
 
-I compare two ways to separate signal from the Standard Model background:
+I compare two kinds of methods to separate signal from the Standard Model background:
 
-- **Supervised learning.** A boosted decision tree (BDT) is trained to tell background from signal.
+- **Supervised learning.** A boosted decision tree (BDT) and a deep neural network (DNN) are trained to tell background from signal.
 - **Density estimation.** A Neural Spline Flow (NSF) learns the probability density of the background only. Events that the model finds unlikely are treated as signal candidates.
 
 The background is a cross-section weighted mixture of Drell–Yan, ZZ, WZ, t̄t, and tW simulations. The signal is a simulated dark matter process, q q̄ → Z χ χ̄. I keep the theoretical background of the project in a public [GitHub repository](https://github.com/Trace-Zero/2209-A).
