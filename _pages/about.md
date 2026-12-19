@@ -24,7 +24,7 @@ I am the principal investigator of a research project supported by the TÜBİTAK
 I compare three machine learning methods with cut-based selections:
 
 - **[Boosted decision tree (BDT)](https://en.wikipedia.org/wiki/Gradient_boosting)** and **[deep neural network (DNN)](https://en.wikipedia.org/wiki/Deep_learning).** Both are trained to tell signal from background.
-- **[Neural spline flow (NSF)](https://arxiv.org/abs/1906.04032).** It learns two probability densities, one for signal and one for background. The ratio of the two densities is the score.
+- **[Neural spline flow (NSF)](https://en.wikipedia.org/wiki/Flow-based_generative_model).** It learns two probability densities, one for signal and one for background. The ratio of the two densities is the score.
 
 The background is a cross-section weighted mixture of Drell–Yan, ZZ, WZ, tt̄ and tW simulations at 13 TeV. The signal is a simulated dark matter process with an axial-vector mediator, pp → Z χ χ̄. I keep the theoretical background of the project in a public [GitHub repository](https://github.com/Trace-Zero/2209-A).
 
