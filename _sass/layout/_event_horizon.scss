@@ -1,14 +1,23 @@
 /* ==========================================================================
    EVENT HORIZON
-   Dark bar at the top and bottom, a thin violet line under the menu and a
-   thin violet ring around the profile photo.
+   Dark starry bar at the top and bottom, a thin violet line under the menu
+   and a thin violet ring around the profile photo.
    ========================================================================== */
 
-/* Top menu: dark bar */
+/* Top and bottom bars: dark, with a star field (images/stars.svg) */
 .masthead,
+.page__footer {
+  background: var(--global-bar-color) url("../../images/stars.svg") repeat;
+}
+
+/* Let the stars show through the menu */
 .masthead__menu-item,
 .greedy-nav,
-.greedy-nav button,
+.greedy-nav button {
+  background: transparent;
+}
+
+/* The drop-down menu on small screens stays a plain dark box */
 .greedy-nav .hidden-links {
   background: var(--global-bar-color);
 }

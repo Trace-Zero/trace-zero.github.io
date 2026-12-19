@@ -1,0 +1,45 @@
+/* ==========================================================================
+   TIMELINE
+   A thin vertical line with a dot for each entry. Used on the CV page.
+   ========================================================================== */
+
+.timeline {
+  list-style: none;
+  margin: 0 0 2em 0.4em;
+  padding: 0 0 0 1.4em;
+  border-left: 1px solid var(--global-border-color);
+
+  li {
+    position: relative;
+    margin-bottom: 1em;
+
+    /* The dot on the line */
+    &::before {
+      content: "";
+      position: absolute;
+      left: -1.4em;
+      top: 0.45em;
+      width: 9px;
+      height: 9px;
+      margin-left: -5px;
+      border-radius: 50%;
+      border: 1px solid var(--global-base-color);
+      background: var(--global-bg-color);
+    }
+
+    /* The first entry of each list (the most recent) gets a filled dot */
+    &:first-child::before {
+      background: var(--global-base-color);
+    }
+  }
+}
+
+.timeline__date {
+  display: block;
+  font-size: $type-size-6;
+  color: var(--global-text-color-light);
+}
+
+.timeline__place {
+  color: var(--global-text-color-light);
+}
